@@ -33,7 +33,7 @@ export default function TestimonialsLayOut(props) {
     <>
       <section className="bg-gray-50 py-16 md:py-24 px-4">
         <div className="max-w-7xl mx-auto">
-          {/* Section Heading */}
+
           <div className="text-center mb-12">
             <h3 className="text-purple-600 font-semibold uppercase tracking-widest text-sm mb-3">
               Testimonials

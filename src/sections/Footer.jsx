@@ -6,7 +6,7 @@ export default function Footer(props) {
   return (
     <footer className="bg-indigo-950 text-white">
       <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
-        {/* About */}
+
         <div>
           <h2 className="text-2xl font-bold mb-4">Lit Ushers</h2>
           <p className="text-gray-300 mb-4">
@@ -21,7 +21,7 @@ export default function Footer(props) {
           </div>
         </div>
 
-        {/* Quick links */}
+
         <div className="flex flex-col gap-2">
           <h2 className="text-xl font-semibold mb-2">Quick Links</h2>
           <NavLink to="/" className={linkStyle}>Home</NavLink>
@@ -32,7 +32,6 @@ export default function Footer(props) {
           <NavLink to="/booAppointment" className={linkStyle}>Book Us</NavLink>
         </div>
 
-        {/* Connect */}
         <div className="flex flex-col gap-2">
           <h2 className="text-xl font-semibold mb-2">Connect</h2>
           <NavLink to="/contact" className={linkStyle}>Contact Us</NavLink>
@@ -48,7 +47,7 @@ export default function Footer(props) {
         </div>
       </div>
 
-      {/* Bottom bar */}
+   
       <div className="border-t border-indigo-800 text-center text-gray-400 py-4">
         © {new Date().getFullYear()} Lit Ushers. All rights reserved.
       </div>

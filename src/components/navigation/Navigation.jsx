@@ -21,12 +21,11 @@ export default function Navigation(props) {
   return (
     <header className="top-0 sticky z-50 bg-purple-600 shadow-sm">
       <div className=" max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-        {/* Brand */}
+
         <NavLink to="/" className="text-2xl font-bold text-white">
           LIT USHERS
         </NavLink>
 
-        {/* Links (desktop) */}
         <nav className="hidden md:flex items-center gap-6">
           {links.map((link) => (
             <NavLink
@@ -40,7 +39,7 @@ export default function Navigation(props) {
           ))}
         </nav>
 
-        {/* Actions (desktop) */}
+
         <div className="hidden md:flex items-center gap-4">
           <Link
             to="/bookAppointment"
@@ -50,7 +49,7 @@ export default function Navigation(props) {
           </Link>
         </div>
 
-        {/* Menu button (phones) */}
+
         <button
           type="button"
           onClick={() => setOpen(!open)}
@@ -60,7 +59,7 @@ export default function Navigation(props) {
         </button>
       </div>
 
-      {/* Menu (phones) */}
+
       {open && (
         <div className="md:hidden border-t border-gray-200 px-4 py-3 flex flex-col gap-3">
           {links.map((link) => (
