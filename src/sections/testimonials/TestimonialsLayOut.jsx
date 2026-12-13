@@ -56,7 +56,6 @@ export default function TestimonialsLayOut(props) {
           </div>
         </div>
       </section>
-      ```
     </>
   );
 }

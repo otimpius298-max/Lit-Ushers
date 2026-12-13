@@ -1,9 +1,96 @@
-export default function GalleryCard(props) {
-    
 
-    return (
-        <>
+import { ChevronLeft, ChevronLeftIcon, ChevronsRightIcon, X } from "lucide-react";
+import { useRef, useState } from "react";
+
+
+export default function GalleryCard(props) {
+  const { photos } = props;
+  const imgRef = useRef(0)
+  const [image, setImage] = useState(photos[0]);
+  const [open, setOpen] = useState(false);
+
+  const handleNextImage =() =>{
+    const numberOfImages = photos.length
+    imgRef.current = imgRef.current + 1
+    if(imgRef.current.length > numberOfImages) imgRef.current = 0
+    setImage(photos[imgRef.current])
+  }
+
+  const handlePrevImage =() =>{
+    if(imgRef.current <= 0) imgRef.current = data.length
+    imgRef.current = data.length - 1
+    setImage(photos[imgRef.current])
+  }
+
+  return (
+   <div>
+    {photos.map((photo) =>(
+            <div onClick={()=>{
+                setImage(photo);
+                setOpen(true)
+            }}
+             key={photo.id}
+        className="grid grid-cols-1 md:grid-cols-4 gap-4">
+
+        <div
+         
+          className="flex justify-center group relative overflow-hidden rounded-xl"
+        >
+          <img
+            src={photo.image}
+            alt={photo.category}
+            className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+          />
+          <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p className="text-white font-semibold">{photo.category}</p>
+          </div>
+        </div>
         
-        </>
-    );
+
+    </div>
+    ))}
+{open && (
+  <div
+  
+    className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+  >
+    <button
+      onClick={() => setOpen(false)}
+      className="absolute top-4 right-4 text-white hover:text-purple-400"
+    >
+      <X size={30} />
+    </button>
+
+    <button
+     onClick={handlePrevImage} 
+      className="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 text-white hover:bg-purple-600"
+    >
+      <ChevronLeftIcon size={30} />
+    </button>
+
+    <div
+  
+      className="flex w-full max-w-3xl flex-col items-center gap-4"
+    >
+      <img
+        src={image.image}
+        alt={image.category}
+        className="max-h-96 w-full rounded-lg object-contain"
+      />
+      <div className="text-center text-white">
+        <p className="font-semibold capitalize">{image.category}</p>
+      </div>
+    </div>
+
+    <button
+
+    onClick={handleNextImage}
+      className="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 rounded-full bg-white/20 p-2 text-white hover:bg-purple-600"
+    >
+      <ChevronsRightIcon size={30} />
+    </button>
+  </div>
+)}
+</div>
+  );
 }

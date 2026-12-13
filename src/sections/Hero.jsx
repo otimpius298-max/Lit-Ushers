@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
 
-// Put your photos in the public/images folder and list them here
+
 const slides = [
   "/images/image3.jpg",
   "/images/image1.jpg",
@@ -13,7 +13,7 @@ const slides = [
 export default function Hero() {
   const [current, setCurrent] = useState(0);
 
-  // Change slide every 5 seconds
+
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % slides.length);
@@ -23,7 +23,7 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative h-screen w-full overflow-hidden">
-      {/* Background slideshow */}
+
       {slides.map((src, index) => (
         <img
           key={src}
@@ -36,13 +36,9 @@ export default function Hero() {
         />
       ))}
 
-      {/* Dark overlay so the text is easy to read */}
-      {/* <div className="absolute inset-0 bg-black/40" /> */}
-
-      {/* Content */}
       <div className="relative z-10 h-full flex flex-col items-center justify-center text-center text-white px-4">
         <p className="tracking-widest text-sm md:text-base mb-4">
-          ORCHID USHERS
+          LIT USHERS
         </p>
 
         <h1 className="text-4xl md:text-6xl font-bold leading-tight">

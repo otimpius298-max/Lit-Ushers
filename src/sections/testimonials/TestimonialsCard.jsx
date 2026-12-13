@@ -11,9 +11,7 @@ export default function TestimonialsCard({test}) {
         <Quote size={35} className="text-purple-500 mb-5" />
 
         <div className="flex gap-1 text-yellow-500 mb-5">
-          {[1, 2, 3, 4, 5].map((star) => (
-            <StarCheckIcon key={star} size={18} fill="currentColor" />
-          ))}
+         
         </div>
 
         <p className="text-gray-600 leading-relaxed mb-7">
