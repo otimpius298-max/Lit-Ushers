@@ -5,10 +5,9 @@ import WhyChoseUs from "../sections/aboutsections/WhyChoseUs";
 import ContactCard from "../sections/contactsection/ContactCard";
 import Footer from "../sections/Footer";
 import CatSection from "../sections/gallerysection/CatSection";
-import GalleryCard from "../sections/gallerysection/GalleryCard";
-import Hero from "../sections/Hero";
 import ServicesLayOut from "../sections/services/ServicesLayOut";
 import TestimonialsLayOut from "../sections/testimonials/TestimonialsLayOut";
+import Hero from "../components/navigation/Hero";
 
 export default function Home(props) {
 
