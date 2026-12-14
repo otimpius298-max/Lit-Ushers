@@ -9,7 +9,7 @@ export default function Navigation(props) {
     {name:"Services", href:"/services"},
     { name: "Gallery", href: "/gallery" },
     { name: "Testimonials", href: "/testimonials" },
-    { name: "Contct Us", href: "/contact" },
+    { name: "Contact Us", href: "/contact" },
   ];
 
   function linkClass({ isActive }) {

@@ -88,6 +88,7 @@ export default function Form(props) {
                   label="Email Address"
                   placeholder="Enter your email address"
                   required
+                  inputClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200"
                 />
               </div>
 
@@ -98,6 +99,7 @@ export default function Form(props) {
                   type="date"
                   label="Select Date"
                   placeholder="selet event date"
+                  inputClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200"
                 />
               </div>
 
@@ -105,7 +107,8 @@ export default function Form(props) {
                 <Textarea
                   label="Message"
                   placeholder="Tell us more about your event..."
-                  minLength={500}
+                  minLength={5}
+                  selectClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200"
                 />
               </div>
 

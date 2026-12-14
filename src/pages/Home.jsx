@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import Navigation from "../components/navigation/Navigation";
 import AboutHeader from "../sections/aboutsections/AboutHeader";
 import WhyChoseUs from "../sections/aboutsections/WhyChoseUs";
@@ -10,7 +11,6 @@ import ServicesLayOut from "../sections/services/ServicesLayOut";
 import TestimonialsLayOut from "../sections/testimonials/TestimonialsLayOut";
 
 export default function Home(props) {
-    
 
     return (
         <>

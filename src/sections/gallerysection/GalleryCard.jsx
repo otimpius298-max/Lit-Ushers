@@ -1,35 +1,36 @@
 
-import { ChevronLeft, ChevronLeftIcon, ChevronsRightIcon, X } from "lucide-react";
+import { ChevronLeftIcon, ChevronsRightIcon, X } from "lucide-react";
 import { useRef, useState } from "react";
 
 
 export default function GalleryCard(props) {
-  const { photos } = props;
+  const { photos=[] } = props;
   const imgRef = useRef(0)
-  const [image, setImage] = useState(photos[0]);
+  const [activeImage, setActiveImage] = useState(photos[0]);
   const [open, setOpen] = useState(false);
 
   const handleNextImage =() =>{
     const numberOfImages = photos.length
     imgRef.current = imgRef.current + 1
-    if(imgRef.current.length > numberOfImages) imgRef.current = 0
-    setImage(photos[imgRef.current])
+    if(imgRef.current > numberOfImages) imgRef.current = 0
+    setActiveImage(photos[imgRef.current])
   }
 
   const handlePrevImage =() =>{
-    if(imgRef.current <= 0) imgRef.current = data.length
-    imgRef.current = data.length - 1
-    setImage(photos[imgRef.current])
+    if(imgRef.current <= 0) imgRef.current = photos.length
+    imgRef.current = photos.length - 1
+    setActiveImage(photos[imgRef.current])
   }
 
   return (
    <div>
     {photos.map((photo) =>(
             <div onClick={()=>{
-                setImage(photo);
+                setActiveImage(photo);
                 setOpen(true)
             }}
              key={photo.id}
+             style={{cursor: "pointer"}}
         className="grid grid-cols-1 md:grid-cols-4 gap-4">
 
         <div
@@ -73,12 +74,12 @@ export default function GalleryCard(props) {
       className="flex w-full max-w-3xl flex-col items-center gap-4"
     >
       <img
-        src={image.image}
-        alt={image.category}
+        src={activeImage.image}
+        alt={activeImage.category}
         className="max-h-96 w-full rounded-lg object-contain"
       />
       <div className="text-center text-white">
-        <p className="font-semibold capitalize">{image.category}</p>
+        <p className="font-semibold capitalize">{activeImage.category}</p>
       </div>
     </div>
 

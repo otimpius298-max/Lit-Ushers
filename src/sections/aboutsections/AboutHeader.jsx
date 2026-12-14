@@ -1,4 +1,8 @@
+import { NavLink } from "react-router-dom";
+
 export default function AboutUs(props) {
+
+  
   const points = ["Professionalism", "Punctuality", "Warm hospitality"];
 
   return (
@@ -34,10 +38,11 @@ export default function AboutUs(props) {
               </p>
             ))}
           </div>
-
+            <NavLink to="/about">
           <button className="mt-20 self-start bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-3 rounded">
             Learn more
           </button>
+          </NavLink>
         </div>
       </div>
     </section>
