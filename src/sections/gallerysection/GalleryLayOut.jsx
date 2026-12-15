@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { fetchPhotos } from "../../api";
 import GalleryNav from "./GalleryNav";
 import GalleryCard from "./GalleryCard";
+import MainGallery from "./MainGallery";
 
 export default function GalleryLayOut(props) {
   const fullGalleryData = useRef(null);
@@ -43,11 +44,11 @@ export default function GalleryLayOut(props) {
     <>
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
-          <GalleryNav
+          {/* <GalleryNav
             category={category}
             onChange={handleChange}
             onFilter={handleFilter}
-          />
+          /> */}
           <GalleryCard photos={galleryPhoto} />
         </div>
       </section>

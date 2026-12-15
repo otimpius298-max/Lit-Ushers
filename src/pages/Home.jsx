@@ -8,6 +8,7 @@ import CatSection from "../sections/gallerysection/CatSection";
 import ServicesLayOut from "../sections/services/ServicesLayOut";
 import TestimonialsLayOut from "../sections/testimonials/TestimonialsLayOut";
 import Hero from "../components/navigation/Hero";
+import MainGallery from "../sections/gallerysection/MainGallery";
 
 export default function Home(props) {
 
@@ -17,6 +18,7 @@ export default function Home(props) {
         <Hero/>
         <AboutHeader/>
         <ServicesLayOut/>
+        <MainGallery/>        
         <WhyChoseUs/>
         <CatSection/>
         <TestimonialsLayOut/>

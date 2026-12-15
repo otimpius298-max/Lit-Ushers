@@ -108,7 +108,6 @@ export default function Form(props) {
                   label="Message"
                   placeholder="Tell us more about your event..."
                   minLength={5}
-                  selectClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200"
                 />
               </div>
 

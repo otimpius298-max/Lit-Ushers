@@ -4,14 +4,18 @@ import Footer from "../sections/Footer";
 import ServicesLayOut from "../sections/services/ServicesLayOut";
 
 export default function Services(props) {
-    
-
-    return (
-        <>
-        <Navigation/>
-        <PagesHero/>
-        <ServicesLayOut/>
-        <Footer/>
-        </>
-    );
+  return (
+    <>
+      <Navigation />
+      <PagesHero
+        title="OUR SERVICES"
+        bgimage="background4"
+        description="Hospitality for"
+        spandescription="every occasion"
+        aboutHero="Six ushering services, each delivered with warmth, order and polish."
+      />
+      <ServicesLayOut />
+      <Footer />
+    </>
+  );
 }

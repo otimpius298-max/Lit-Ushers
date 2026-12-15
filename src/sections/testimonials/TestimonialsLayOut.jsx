@@ -1,5 +1,5 @@
-import { Icon, Quote, Star, StarCheck, StarCheckIcon } from "lucide-react";
-import TestimonialsCard from "./TestimonialsCard";
+import { QuoteIcon } from "lucide-react";
+import SectionLayOut from "../../components/navigation/SectionLayOut";
 
 export default function TestimonialsLayOut(props) {
   const testimonials = [
@@ -31,31 +31,42 @@ export default function TestimonialsLayOut(props) {
 
   return (
     <>
-      <section className="bg-gray-50 py-16 md:py-24 px-4">
-        <div className="max-w-7xl mx-auto">
+      <SectionLayOut title="Testimonials" description="What Our Clients Say!">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {testimonials.map((test) => (
+            <div
+              key={test.name}
+              className="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition duration-300 hover:-translate-y-2"
+            >
 
-          <div className="text-center mb-12">
-            <h3 className="text-purple-600 font-semibold uppercase tracking-widest text-sm mb-3">
-              Testimonials
-            </h3>
+              <div className="flex gap-1 text-yellow-500 mb-5">
+               
+              </div>
 
-            <h1 className="text-3xl md:text-5xl font-bold text-gray-900">
-              What Our Clients Say!
-            </h1>
+              <p className="text-gray-600 leading-relaxed mb-7">
+                {test.description}
+              </p>
 
-            <p className="text-gray-500 mt-4 max-w-2xl mx-auto">
-              Hear from clients who have trusted LIT Ushers to make their events
-              welcoming, organized and memorable.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {testimonials.map(test =><TestimonialsCard key={test.name} test={test}>
-                    {test.name}
-                </TestimonialsCard>
-            )}
-          </div>
+              <div className="flex items-center gap-4 border-t pt-5">
+                <img
+                  src={test.image}
+                  alt={test.name}
+                  className="w-14 h-14 rounded-full object-cover"
+                />
+
+                <div>
+                  <h4 className="font-bold text-gray-900">
+                    {test.title} <span>{test.name}</span>
+                  </h4>
+                  <p className="text-sm text-purple-600">
+                    {test.review}
+                  </p>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
-      </section>
+      </SectionLayOut>
     </>
   );
 }

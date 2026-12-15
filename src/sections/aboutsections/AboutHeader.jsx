@@ -8,17 +8,17 @@ export default function AboutUs(props) {
   return (
     <section className="bg-gray-50 py-40">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-stretch">
-        {/* Image: taller than the text on desktop */}
+        
         <div className="">
-          {/* Purple offset shape behind the image */}
+        
           <img
             src="/images/image6.jpg"
             alt="LIT Ushers team at an event"
-            className="w-full h-20 md:h-120 object-cover rounded-lg shadow-xl"
+            className="w-full aspect-square md:h-120 object-cover rounded-lg shadow-xl"
           />
         </div>
 
-        {/* Text */}
+        
         <div className="flex flex-col justify-center gap-5">
           <h2 className="text-center md:text-2xl font-bold text-purple-600">
             About Us</h2>
