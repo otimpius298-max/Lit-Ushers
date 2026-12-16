@@ -10,10 +10,9 @@ export default function ServicesLayOut(props) {
       >
         <ServicesCard />
       </SectionLayOut>
-      <SectionLayOut
-        title="Testimonials"
-        description="What our Clients Say"
-      ></SectionLayOut>
+    <SectionLayOut
+        title="Our Gallery"
+        description="Projects we Handled in Gallery"/>
     </>
   );
 }
