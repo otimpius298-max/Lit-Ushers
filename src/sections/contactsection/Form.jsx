@@ -93,7 +93,7 @@ export default function Form(props) {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <Select options={options} label="Event Type" required />
+                <Select options={options} placeholder="select event..." label="Event Type" selectClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200" required />
 
                 <Input
                   type="date"
@@ -105,6 +105,7 @@ export default function Form(props) {
 
               <div>
                 <Textarea
+                textareaClassName="bg-gray-50 border border-gray-300 rounded-lg hover:border-purple-400 focus:border-purple-600 focus:ring-2 focus:ring-purple-200"
                   label="Message"
                   placeholder="Tell us more about your event..."
                   minLength={5}

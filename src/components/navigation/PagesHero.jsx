@@ -15,7 +15,7 @@ export default function PagesHero(props) {
       style={{ backgroundImage: `url(${bg})` }}
       className="relative bg-cover bg-center py-20 md:py-32 px-4"
     >
-      <div className="bg-black/40 absolute inset-0"></div>
+      <div className="bg-black/70 absolute inset-0"></div>
       <div className="relative z-10 max-w-4xl mx-auto text-center">
         <h1 className="text-sm md:text-base font-semibold tracking-widest text-purple-400 mb-4">
           {title}
