@@ -23,7 +23,8 @@ export default function Navigation(props) {
       <div className=" max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
 
         <NavLink to="/" className="text-2xl font-bold text-white">
-          LIT USHERS
+        <img className="w-10 h-10 rounded-full" src="/images/2.png" alt="LIT USHERS" />
+          
         </NavLink>
 
         <nav className="hidden md:flex items-center gap-6">

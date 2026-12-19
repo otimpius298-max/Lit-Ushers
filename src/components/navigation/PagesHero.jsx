@@ -24,7 +24,7 @@ export default function PagesHero(props) {
         <div>
           <p className="text-3xl sm:text-4xl md:text-6xl font-bold text-white leading-tight">
             {description}{" "}
-            <span className="text-purple-500">{spandescription}</span>
+            <span className="text-yellow-50">{spandescription}</span>
           </p>
         </div>
 
