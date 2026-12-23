@@ -30,7 +30,7 @@ export default function AboutUs(props) {
             looks after them, so hosts can enjoy their own occasion.
           </p>
 
-          <div className="flex flex-row gap-6">
+          <div className="flex flex-row flex-wrap gap-6">
             {points.map((point) => (
               <p key={point} className="flex items-center gap-3 text-indigo-950 font-semibold">
                 <i className="fa-solid fa-check text-purple-600"></i>

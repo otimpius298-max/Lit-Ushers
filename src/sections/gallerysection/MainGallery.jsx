@@ -13,9 +13,10 @@ export default function MainGallery(props) {
 
   return (
     <>
+     <SectionLayOut
+        title="Our Gallery"
+        description="Projects we Handled in Gallery">
 
-      <div className="max-w-6xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-4 md:grid-cols-3 md:h=96 gap-4 lg:grid-cols-3">
           
           {gallery.map((photo, index) => (
             <div key={photo.id} className={index === 0 ? "md:col-soan-2 rounded-2xl" : "overflow-hidden rounded-2xl"}>
@@ -26,10 +27,9 @@ export default function MainGallery(props) {
               />
             </div>
           ))}
-          
-        </div>
-      </div>
 
+
+</SectionLayOut>
     </>
   );
 }

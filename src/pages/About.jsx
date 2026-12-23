@@ -11,7 +11,7 @@ export default function About(props) {
         <>
         
         <Navigation/>
-        <PagesHero title="About us" bgimage="background1" description="Creating Memorial" spandescription="First Impression" aboutHero="Who we are, what we do"/>
+        <PagesHero title="ABOUT US" bgimage="background1" description="Creating Memorial" spandescription="First Impression" aboutHero="Who we are, what we do"/>
         <AboutHeader/>
         <WhyChoseUs/>
         <Footer/>

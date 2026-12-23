@@ -31,7 +31,7 @@ export default function Hero() {
           src={src}
           alt=""
           className={
-            "absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 " +
+            "absolute inset-0 w-full h-full object-cover transition-transform duration-1000 " +
             (index === current ? "opacity-100" : "opacity-0")
           }
         />
@@ -54,7 +54,7 @@ export default function Hero() {
         </p>
 
         <div className="mt-8 flex gap-4">
-        <Button text="Talk to us!" variant="normal"/>
+
 
           <NavLink
             to="/contact"
