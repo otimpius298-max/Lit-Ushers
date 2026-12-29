@@ -23,7 +23,7 @@ export default function ReachUs(props) {
     </div>
 
     <div className="grid grid-cols-1 gap-6">
-      <div className="flex items-center gap-4 bg-white rounded-lg shadow p-6 border-l-4 border-purple-600">
+      <div className="flex items-center gap-4 bg-white rounded-lg shadow p-6">
         <div className="shrink-0 w-12 h-12 rounded-full bg-purple-600 text-white flex items-center justify-center">
           <PhoneCall size={25} />
         </div>

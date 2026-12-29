@@ -10,7 +10,7 @@ export default function ServicesCard(props) {
       url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFrwzIpDeuLruU5-t1Ni_7VdYuaPFu98GRY81t2U2xKpVb9dY6AQ_Ytm8k&s=10"
     },
     {
-      title: "Weeding",
+      title: "Weddings",
       description:
         "From church aisles to reception halls, our ushers ensure seamless coordination, elegance, and calm on your special day.",
       icon: Church,

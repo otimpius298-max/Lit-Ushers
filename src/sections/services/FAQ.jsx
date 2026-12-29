@@ -17,7 +17,7 @@ export default function FAQ() {
 
     return (
         <SectionLayOut title="FAQ" description="Good Questions">
-            <div className="flex flex-col justify-center md:px-50">
+            <div className="flex flex-col justify-center px-5 md:px-50">
                 {questions.map(faq => (
                     <div key={faq.question} className="border-b py-4">
                         <button
