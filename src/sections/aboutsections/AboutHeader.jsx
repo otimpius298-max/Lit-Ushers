@@ -40,7 +40,7 @@ export default function AboutUs(props) {
           </div>
             <NavLink to="/about">
           <button className="mt-20 self-start bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-3 rounded">
-            Learn more
+            Learn more →
           </button>
           </NavLink>
         </div>

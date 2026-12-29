@@ -6,7 +6,7 @@ export default function Navigation(props) {
   const links = [
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
-    {name:"Services", href:"/services"},
+    { name: "Services", href: "/services" },
     { name: "Gallery", href: "/gallery" },
     { name: "Testimonials", href: "/testimonials" },
     { name: "Contact Us", href: "/contact" },
@@ -14,17 +14,22 @@ export default function Navigation(props) {
 
   function linkClass({ isActive }) {
     return isActive
-      ? ("text-amber-200 font-semibold")
+      ? "text-amber-200 font-semibold"
       : "text-white font-medium hover:text-amber-200";
   }
 
   return (
     <header className="top-0 sticky z-50 bg-purple-600 shadow-sm">
       <div className=" max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-
         <NavLink to="/" className="text-2xl font-bold text-white">
-        <img className="w-10 h-10 rounded-full" src="/images/2.png" alt="LIT USHERS" />
-          
+          <div className="flex gap-4">
+            <img
+              className="w-10 h-10 rounded-full"
+              src="/images/2.png"
+              alt="LIT USHERS"
+            />
+            <p className="font-semibold">LIT USHERS</p>
+          </div>
         </NavLink>
 
         <nav className="hidden md:flex items-center gap-6">
@@ -40,7 +45,6 @@ export default function Navigation(props) {
           ))}
         </nav>
 
-
         <div className="hidden md:flex items-center gap-4">
           <Link
             to="/bookAppointment"
@@ -50,16 +54,14 @@ export default function Navigation(props) {
           </Link>
         </div>
 
-
         <button
           type="button"
           onClick={() => setOpen(!open)}
-          className="md:hidden border border-gray-300 rounded px-3 py-1 text-gray-700"
+          className="md:hidden border border-gray-300 rounded px-3 py-1 text-white"
         >
           {open ? "Close" : "Menu"}
         </button>
       </div>
-
 
       {open && (
         <div className="md:hidden border-t border-gray-200 px-4 py-3 flex flex-col gap-3">

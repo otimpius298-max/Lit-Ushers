@@ -21,7 +21,6 @@ export default function Home(props) {
         <MainGallery/>        
         <WhyChoseUs/>
         <CatSection/>
-        <TestimonialsLayOut/>
         <ContactCard/>
         <Footer/>
         </>

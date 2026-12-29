@@ -1,7 +1,9 @@
 import Navigation from "../components/navigation/Navigation";
 import PagesHero from "../components/navigation/PagesHero";
 import Footer from "../sections/Footer";
+import FAQ from "../sections/services/FAQ.jsx";
 import ServicesLayOut from "../sections/services/ServicesLayOut";
+import Steps from "../sections/services/Steps";
 
 export default function Services(props) {
   return (
@@ -15,6 +17,8 @@ export default function Services(props) {
         aboutHero="Six ushering services, each delivered with warmth, order and polish."
       />
       <ServicesLayOut />
+      <Steps/>
+      <FAQ/>
       <Footer />
     </>
   );

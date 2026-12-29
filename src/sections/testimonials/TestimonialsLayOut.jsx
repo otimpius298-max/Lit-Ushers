@@ -31,7 +31,7 @@ const testimonials = [
 export default function TestimonialsLayOut() {
   return (
     <SectionLayOut title="Testimonials" description="What Our Clients Say!">
-      
+                <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {testimonials.map((test) => (
           <div
             key={test.name}
@@ -61,7 +61,7 @@ export default function TestimonialsLayOut() {
             </div>
           </div>
         ))}
-      
+      </div>
     </SectionLayOut>
   );
 }
