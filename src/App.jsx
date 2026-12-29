@@ -6,11 +6,15 @@ import Testimonials from "./pages/Testimonials";
 import Appointment from "./pages/Appointment";
 import Contact from "./pages/Contact";
 import Services from "./pages/Services";
+import LayOut from "./components/navigation/LayOut";
 
 export default function App(props) {
   
 
   const router = createBrowserRouter([
+    {
+      element: <LayOut/>,
+      children:[
     {
       path: "/",
       element: <Home/>
@@ -38,6 +42,8 @@ export default function App(props) {
     {
       path: "/services",
       element: <Services/>
+    }
+    ]
     }
   ])
 

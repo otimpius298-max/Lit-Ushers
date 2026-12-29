@@ -26,7 +26,7 @@ export default function Footer(props) {
           <h2 className="text-xl font-semibold mb-2">Quick Links</h2>
           <NavLink to="/" className={linkStyle}>Home</NavLink>
           <NavLink to="/about" className={linkStyle}>About</NavLink>
-          <NavLink to="services" className={linkStyle}>Services</NavLink>
+          <NavLink to="/services" className={linkStyle}>Services</NavLink>
           <NavLink to="/contact" className={linkStyle}>Contact Us</NavLink>
           <NavLink to="/testimonials" className={linkStyle}>Testimonials</NavLink>
           <NavLink to="/booAppointment" className={linkStyle}>Book Us</NavLink>
