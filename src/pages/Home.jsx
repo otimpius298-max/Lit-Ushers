@@ -9,6 +9,7 @@ import ServicesLayOut from "../sections/services/ServicesLayOut";
 import TestimonialsLayOut from "../sections/testimonials/TestimonialsLayOut";
 import Hero from "../components/navigation/Hero";
 import MainGallery from "../sections/gallerysection/MainGallery";
+import Steps from "../sections/services/Steps";
 
 export default function Home(props) {
 
@@ -16,11 +17,9 @@ export default function Home(props) {
         <>
         <Navigation/>
         <Hero/>
-        <AboutHeader/>
-        <ServicesLayOut/>
-        <MainGallery/>        
+        <AboutHeader/>       
         <WhyChoseUs/>
-        <CatSection/>
+        <Steps/>
         <ContactCard/>
         <Footer/>
         </>

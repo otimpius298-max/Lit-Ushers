@@ -29,7 +29,7 @@ export default function Footer(props) {
           <NavLink to="/services" className={linkStyle}>Services</NavLink>
           <NavLink to="/contact" className={linkStyle}>Contact Us</NavLink>
           <NavLink to="/testimonials" className={linkStyle}>Testimonials</NavLink>
-          <NavLink to="/booAppointment" className={linkStyle}>Book Us</NavLink>
+          <NavLink to="/bookAppointment" className={linkStyle}>Book Us</NavLink>
         </div>
 
         <div className="flex flex-col gap-2">

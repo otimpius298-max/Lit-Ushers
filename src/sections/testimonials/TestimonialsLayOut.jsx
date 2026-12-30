@@ -1,4 +1,4 @@
-import { QuoteIcon } from "lucide-react";
+import { Hourglass, House, MonitorSpeaker, QuoteIcon } from "lucide-react";
 import SectionLayOut from "../../components/navigation/SectionLayOut";
 
 const testimonials = [
@@ -38,7 +38,7 @@ export default function TestimonialsLayOut() {
             className="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition duration-300 hover:-translate-y-2"
           >
             <div className="text-purple-600 mb-5">
-              <QuoteIcon className="w-8 h-8" />
+              {/* <Hourglass size={25}/> */}
             </div>
 
             <p className="text-gray-600 leading-relaxed mb-7">

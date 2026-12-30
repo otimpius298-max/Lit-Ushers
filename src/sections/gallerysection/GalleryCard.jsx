@@ -61,11 +61,11 @@ export default function GalleryCard(props) {
             <ChevronLeftIcon size={30} />
           </button>
 
-          <div className="flex w-full max-w-3xl flex-col items-center">
+          <div className="flex w-full max-w-6xl flex-col items-center">
             <img
               src={activeImage.image}
               alt={activeImage.category}
-              className="max-h-96 w-full rounded-lg object-contain"
+              className="max-h-screen w-full rounded-lg object-contain"
             />
             <div className="text-center text-white">
               <p className="font-semibold capitalize">{activeImage.category}</p>

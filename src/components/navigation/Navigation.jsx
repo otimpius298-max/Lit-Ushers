@@ -19,7 +19,7 @@ export default function Navigation(props) {
   }
 
   return (
-    <header className="top-0 sticky z-50 bg-purple-600 shadow-sm">
+    <header className="top-0 sticky z-50 bg-indigo-950 shadow-sm">
       <div className=" max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
         <NavLink to="/" className="text-2xl font-bold text-white">
           <div className="flex gap-4">
