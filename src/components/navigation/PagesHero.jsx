@@ -17,14 +17,14 @@ export default function PagesHero(props) {
     >
       <div className="bg-black/70 absolute inset-0"></div>
       <div className="relative z-10 max-w-4xl mx-auto text-center">
-        <h1 className="text-sm md:text-base font-semibold tracking-widest text-purple-400 mb-4">
+        <h1 className="text-sm md:text-base font-semibold tracking-widest text-amber-200 mb-4">
           {title}
         </h1>
 
         <div>
           <p className="text-3xl sm:text-4xl md:text-6xl font-bold text-white leading-tight">
             {description}{" "}
-            <span className="text-yellow-50">{spandescription}</span>
+            <span className="text-amber-200">{spandescription}</span>
           </p>
         </div>
 

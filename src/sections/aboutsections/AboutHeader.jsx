@@ -20,7 +20,7 @@ export default function AboutUs(props) {
 
         
         <div className="flex flex-col justify-center gap-5">
-          <h2 className="text-center md:text-2xl font-bold text-purple-600">
+          <h2 className="text-center md:text-2xl font-bold text-indigo-950">
             About Us</h2>
             <h1 className="text-3xl md:text-4xl">Creating Memorable First Impressions.</h1>
           <p className="text-gray-600 text-lg">
@@ -33,13 +33,13 @@ export default function AboutUs(props) {
           <div className="flex flex-row flex-wrap gap-6">
             {points.map((point) => (
               <p key={point} className="flex items-center gap-3 text-indigo-950 font-semibold">
-                <i className="fa-solid fa-check text-purple-600"></i>
+                <i className="fa-solid fa-check text-purple-700"></i>
                 <span>{point}</span>
               </p>
             ))}
           </div>
             <NavLink to="/about">
-          <button className="mt-20 self-start bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-3 rounded">
+          <button className="mt-20 self-start bg-indigo-950 hover:bg-indigo-900 text-white font-semibold px-6 py-3 rounded">
             Learn more →
           </button>
           </NavLink>

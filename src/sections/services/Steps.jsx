@@ -22,7 +22,7 @@ export default function Steps() {
               key={step.no}
               className="group bg-white rounded-2xl p-6 shadow-sm border border-gray-200 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-purple-300"
             >
-              <p className="flex items-center justify-center h-12 w-12 rounded-xl bg-purple-100 text-purple-700 text-lg font-bold transition group-hover:bg-purple-600 group-hover:text-white">
+              <p className="flex items-center justify-center h-12 w-12 rounded-xl bg-purple-100 text-indigo-950 text-lg font-bold transition group-hover:bg-indigo-950 group-hover:text-white">
                 {step.no}
               </p>
               <h3 className="mt-5 font-serif text-2xl font-bold text-gray-900">

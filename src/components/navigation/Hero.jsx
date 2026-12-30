@@ -43,7 +43,7 @@ export default function Hero() {
         </p>
 
         <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-          WHERE <span className="text-purple-400">EXPERIENCE</span>
+          WHERE <span className="text-indigo-950">EXPERIENCE</span>
           <br />
           MEETS ELEGANCE
         </h1>
@@ -58,13 +58,13 @@ export default function Hero() {
 
           <NavLink
             to="/contact"
-            className="bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-3 rounded"
+            className="bg-indigo-800 hover:bg-indigo-950 text-white font-semibold px-6 py-3 rounded"
           >
             Talk to us!
           </NavLink>
           <NavLink
             to="/about"
-            className="border border-white hover:bg-white hover:text-black font-semibold px-6 py-3 rounded"
+            className="border border-amber-200 hover:bg-white hover:text-black font-semibold px-6 py-3 rounded"
           >
             Read more
           </NavLink>

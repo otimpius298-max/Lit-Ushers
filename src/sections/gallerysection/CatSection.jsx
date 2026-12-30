@@ -29,8 +29,8 @@ export default function CatSection(props) {
     <div>
       <NavLink
         to="/contact"
-        className="inline-block bg-purple-600 hover:bg-purple-700
-        text-white font-semibold px-8 py-4 rounded-lg
+        className="inline-block bg-amber-200 hover:bg-amber-300
+        text-indigo-950 font-semibold px-8 py-4 rounded-lg
         shadow-lg hover:shadow-purple-500/30
         transition-all duration-300 hover:scale-105"
       >

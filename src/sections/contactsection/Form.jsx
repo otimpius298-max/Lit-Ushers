@@ -49,7 +49,7 @@ export default function Form(props) {
       <section className="bg-gray-50 px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
-            <h3 className="text-purple-600 font-semibold uppercase tracking-widest text-sm mb-3">
+            <h3 className="text-indigo-950 font-semibold uppercase tracking-widest text-sm mb-3">
               Get In Touch
             </h3>
 
@@ -116,7 +116,7 @@ export default function Form(props) {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full bg-purple-600 hover:bg-purple-700
+                  className="w-full bg-indigo-900 hover:bg-purple-900
             text-white font-semibold py-3.5 rounded-lg
             transition-all duration-300 hover:shadow-lg
             hover:shadow-purple-500/30"

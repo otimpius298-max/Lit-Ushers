@@ -1,4 +1,4 @@
-import { SquareTextAlignBottomCenterIcon, TrainHighSpeed } from "lucide-react";
+import { Briefcase, SquareTextAlignBottomCenterIcon, TrainHighSpeed } from "lucide-react";
 import { BiSolidInstitution } from "react-icons/bi";
 import { GiSkills } from "react-icons/gi";
 
@@ -23,7 +23,7 @@ export default function WhyChoseUsCard(props) {
         {
             title: "Attention to Detail",
             description: "From coordination to execution, we ensure every detail is handled with precision and care.",
-            icon: SquareTextAlignBottomCenterIcon
+            icon: Briefcase
         }
       ];
     
@@ -37,7 +37,7 @@ export default function WhyChoseUsCard(props) {
             key={index}
             className="shadow p-6 hover:shadow-lg"
           >
-            <Icon size={25} className="text-purple-600 mb-3" />
+            <Icon size={25} className="text-amber-200 mb-3" />
             <h3 className="text-xl font-semibold text-white mb-2">
               {text.title}
             </h3>

@@ -10,7 +10,7 @@ export default function ReachUs(props) {
 <section className="bg-indigo-950 py-12 md:py-20 px-4">
   <div className="max-w-6xl mx-auto">
     <div className="text-center max-w-2xl mx-auto">
-      <h4 className="text-purple-400 font-semibold tracking-widest text-sm mb-2">
+      <h4 className="text-amber-200 font-semibold tracking-widest text-sm mb-2">
         CONTACT US
       </h4>
       <h1 className="text-2xl md:text-4xl font-bold text-white mb-4">
@@ -24,7 +24,7 @@ export default function ReachUs(props) {
 
     <div className="grid grid-cols-1 gap-6">
       <div className="flex items-center gap-4 bg-white rounded-lg shadow p-6">
-        <div className="shrink-0 w-12 h-12 rounded-full bg-purple-600 text-white flex items-center justify-center">
+        <div className="shrink-0 w-12 h-12 rounded-full bg-indigo-950 text-white flex items-center justify-center">
           <PhoneCall size={25} />
         </div>
         <div>
@@ -36,7 +36,7 @@ export default function ReachUs(props) {
       </div>
 
       <div className="flex items-center gap-4 bg-white rounded-lg shadow p-6">
-        <div className="shrink-0 w-12 h-12 rounded-full bg-purple-600 text-white flex items-center justify-center">
+        <div className="shrink-0 w-12 h-12 rounded-full bg-indigo-950 text-white flex items-center justify-center">
           <MdEmail size={25} />
         </div>
         <div>
@@ -50,7 +50,7 @@ export default function ReachUs(props) {
       </div>
 
       <div className="flex items-center gap-4 bg-white rounded-lg shadow p-6">
-        <div className="shrink-0 w-12 h-12 rounded-full bg-purple-600 text-white flex items-center justify-center">
+        <div className="shrink-0 w-12 h-12 rounded-full bg-indigo-950 text-white flex items-center justify-center">
           <Locate size={25} />
         </div>
         <div>

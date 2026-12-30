@@ -48,7 +48,7 @@ export default function Navigation(props) {
         <div className="hidden md:flex items-center gap-4">
           <Link
             to="/bookAppointment"
-            className="hover:bg-white hover:text-purple-600 border-2 border-white text-white px-4 py-2 rounded-md font-medium"
+            className="hover:bg-white hover:text-indigo-950 border-2 border-amber-200 text-white px-4 py-2 rounded-md font-medium"
           >
             Book Now
           </Link>
